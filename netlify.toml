@@ -1,0 +1,9 @@
+# Netlify 설정: site 폴더를 그대로 홈페이지로 올립니다. 빌드 과정은 없습니다.
+[build]
+  publish = "site"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
