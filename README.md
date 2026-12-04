@@ -12,7 +12,8 @@
 | `site/styles.css` | 디자인 |
 | `site/assets/` | 사진, 도면, 로고 |
 | `site/robots.txt`, `site/sitemap.xml` | 검색엔진 안내 파일 |
-| `netlify.toml` | Netlify 배포 설정 (`site` 폴더를 그대로 게시) |
+| `vercel.json` | Vercel 배포 설정 (`site` 폴더를 그대로 게시, 빌드 없음) — 2026-12 이후 게시 위치 |
+| `netlify.toml` | 예전 Netlify 배포 설정 (이전 완료 후 정리 예정) |
 
 ## 수정 원칙
 
