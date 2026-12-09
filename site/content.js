@@ -94,7 +94,7 @@ const CONTENT = {
   "technologies": [
     {
       "id": "hcs",
-      "name": "H.C.S",
+      "name": "H.C.S 공법",
       "full": "H.C.S 공법",
       "english": "H-PILE + HAT SHEET PILE",
       "patent": "10-1984067",
@@ -125,7 +125,7 @@ const CONTENT = {
     },
     {
       "id": "psp",
-      "name": "P.S.P",
+      "name": "P.S.P 공법",
       "full": "P.S.P 공법",
       "english": "PLASTIC SHEET PILE",
       "patent": "10-1836416",
@@ -177,7 +177,7 @@ const CONTENT = {
     },
     {
       "id": "tension-pile",
-      "name": "Dual Tension Pile",
+      "name": "Dual Tension Pile 공법",
       "full": "긴장형 토류벽 지주",
       "english": "DUAL TENSION PILE",
       "patent": "10-2442328",
@@ -199,7 +199,7 @@ const CONTENT = {
     },
     {
       "id": "shaft",
-      "name": "수직갱 암파쇄",
+      "name": "수직갱 암파쇄 공법",
       "full": "수직갱 암파쇄 공법",
       "english": "VERTICAL SHAFT ROCK BREAKING",
       "image": "shaft-diagram.webp",
@@ -207,6 +207,48 @@ const CONTENT = {
       "features": [],
       "condition": "상세 적용조건과 시공방안은 별도 문의해 주시기 바랍니다.",
       "category": "OTHER"
+    },
+    {
+      "id": "core-lock",
+      "name": "Core-Lock Pile 공법",
+      "full": "CORE-LOCK SHEET PILE™ 400",
+      "english": "CORE-REINFORCED HOLLOW SHEET PILE",
+      "status": "개발 중",
+      "image": "corelock-render.webp",
+      "diagram": "corelock-section.webp",
+      "imageLabel": "CORE-LOCK 보강재 삽입 개념 렌더링",
+      "diagramLabel": "CORE-LOCK 단면 개념도 (최종 치수는 9 mm CAD로 확정)",
+      "summary": "재생 PVC 기반의 내부 코어 보강형 중공 시트파일. 현재 개발 단계입니다.",
+      "features": [
+        "중공 단면과 내부 격벽(셀)으로 단면 강성을 높이는 설계",
+        "내부 약 120 mm 공간에 필요 시 H형강·강관·목재말뚝을 넣어 보강",
+        "인터록으로 연결되는 연속 벽체",
+        "재생 PVC 원료를 활용한 자원순환형 소재"
+      ],
+      "specs": [
+        [
+          "체결 피치(유효폭)",
+          "400 mm (CAD 확인 예정)"
+        ],
+        [
+          "보강 셀 높이",
+          "약 120 mm"
+        ],
+        [
+          "두께",
+          "9 mm (단일 규격)"
+        ],
+        [
+          "보강재(선택)",
+          "H-100×100 / Ø100 강관 / 목재말뚝"
+        ],
+        [
+          "재료",
+          "재생 PVC 기반"
+        ]
+      ],
+      "condition": "적용 검토 분야: 수로·하천, 토류벽, 차수·차단, 사면보강. 개발 단계 제품으로 구조성능·시험·인증 수치는 검증 후 확정하며, 실제 적용은 현장별 구조검토 후 결정합니다.",
+      "category": "CORE-LOCK"
     }
   ],
   "equipment": [
@@ -564,5 +606,41 @@ const CONTENT = {
         3
       ]
     ]
-  }
+  },
+  "techGroups": [
+    {
+      "id": "temporary",
+      "no": "01",
+      "en": "TEMPORARY WORKS",
+      "name": "가시설 공법",
+      "desc": "말뚝을 2열 또는 1열로 세워 굴착면을 지지하는 자립식 흙막이 가시설 공법입니다.",
+      "items": [
+        "double-pile",
+        "inclined-pile",
+        "tension-pile"
+      ]
+    },
+    {
+      "id": "sheet",
+      "no": "02",
+      "en": "SHEET PILE",
+      "name": "SHEET PILE 공법",
+      "desc": "시트파일(널말뚝)을 연결해 벽체를 만들고 토류·차수·호안 등에 적용하는 공법입니다.",
+      "items": [
+        "hcs",
+        "psp",
+        "core-lock"
+      ]
+    },
+    {
+      "id": "rock",
+      "no": "03",
+      "en": "ROCK BREAKING",
+      "name": "암파쇄 공법",
+      "desc": "암반 구간을 파쇄해 굴착하는 공법입니다.",
+      "items": [
+        "shaft"
+      ]
+    }
+  ]
 };
