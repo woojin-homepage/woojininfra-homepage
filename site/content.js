@@ -203,8 +203,8 @@ const CONTENT = {
       "full": "BRMC 공법",
       "english": "BRIO RIPPER MACHINE FOR ROCK CRUSHING",
       "status": "당사 적용관계 확인 필요",
-      "image": "brmc-render.webp",
-      "imageLabel": "브리오 진동리퍼 장착 굴착기 (개발사 자료)",
+      "image": "brmc-concept.webp",
+      "imageLabel": "브리오 진동리퍼 개념도 (개발사 자료)",
       "photo": "brmc-photo.webp",
       "photoCaption": "BRMC 공법 현장 적용 사진 (개발사 자료)",
       "patent": "10-2486334",
@@ -246,9 +246,7 @@ const CONTENT = {
         ]
       ],
       "condition": "노천 현장의 암 터파기 공사에 적용합니다. 암반 강도에 따라 단독 시공 또는 천공·할암 조합 시공을 선택합니다.",
-      "category": "BRMC",
-      "diagram": "brmc-structure.webp",
-      "diagramLabel": "BRMC 주요 구조 및 작동원리 (개발사 자료)"
+      "category": "BRMC"
     },
     {
       "id": "shaft",
